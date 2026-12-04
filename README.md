@@ -8,3 +8,4 @@ I am learning Git and GitHub.
 - Push
 - Pull
 - Branch
+- I am practicing Git Pull from GitHub.
